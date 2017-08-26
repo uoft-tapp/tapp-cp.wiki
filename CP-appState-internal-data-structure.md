@@ -1,33 +1,24 @@
 ### DB data
 ```
 "offers": {
-  "fetching": int,                            # count of currently active GET requests for this resource
+  "fetching": int,                           # count of currently active GET requests for this resource
   "list": {  
-    offerId: {                                # offer.id
+    offerId: {                               # offer.id
       "applicantId": int,                    # offer.applicant_id
       "firstName": string,                   # offer.applicant.first_name
       "lastName": string,                    # offer.applicant.last_name
       "studentNumber": int,                  # offer.applicant.student_number
-      "email": string,                        # offer.applicant.email
-      "contractDetails": {
-        "position": string,                   # offer.position
-        "sessionalYear": int,                # offer.session.year,
-        "sessionalSemester": int,            # offer.session.semester,
-        "hours": int,                         # offer.hours,
-        "startDate": string,                 # offer.session.start_date
-        "endDate: string,                    # offer.session.end_date
-        "pay": int,                           # offer.session.pay
-        "link": string,                       # offer.link
-        "signature": blob,                    # offer.signature
-      },
-      "contractStatuses": {
-        "nagCount": int,                     # offer.nag_count
-        "status": string,                     # offer.status
-        "hrStatus": string,                  # offer.hr_status
-        "ddahStatus": string,                # offer.ddah_status
-        "sentAt": string,                    # offer.send_date,
-        "printedAt": string,                 # offer.print_time
-      }
+      "email": string,                       # offer.applicant.email
+      "position": string,                    # offer.position
+      "session": sessionId [int]             # offer.session.id
+      "hours": int,                          # offer.hours
+      "signature": blob,                     # offer.signature
+      "nagCount": int,                       # offer.nag_count
+      "status": string,                      # offer.status
+      "hrStatus": string,                    # offer.hr_status
+      "ddahStatus": string,                  # offer.ddah_status
+      "sentAt": string,                      # offer.send_date,
+      "printedAt": string,                   # offer.print_time
     }
   }
 }
