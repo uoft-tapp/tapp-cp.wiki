@@ -30,7 +30,7 @@
       "startDate": string,
       "endDate": string,
       "semester": string,
-      "pay": int
+      "pay": number
     }
   }
 }
