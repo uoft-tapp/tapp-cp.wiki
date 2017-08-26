@@ -12,7 +12,6 @@
       "position": string,                    # offer.position
       "session": sessionId [int]             # offer.session.id
       "hours": int,                          # offer.hours
-      "signature": string,                   # offer.signature
       "nagCount": int,                       # offer.nag_count
       "status": string,                      # offer.status
       "hrStatus": string,                    # offer.hr_status
