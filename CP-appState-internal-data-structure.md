@@ -4,30 +4,43 @@
   "fetching": int,                            # count of currently active GET requests for this resource
   "list": {  
     offerId: {                                # offer.id
-      "applicant_id": int,                    # offer.applicant_id
-      "first_name": string,                   # offer.applicant.first_name
-      "last_name": string,                    # offer.applicant.last_name
-      "student_number": int,                  # offer.applicant.student_number
+      "applicantId": int,                    # offer.applicant_id
+      "firstName": string,                   # offer.applicant.first_name
+      "lastName": string,                    # offer.applicant.last_name
+      "studentNumber": int,                  # offer.applicant.student_number
       "email": string,                        # offer.applicant.email
-      "contract_details": {
+      "contractDetails": {
         "position": string,                   # offer.position
-        "sessional_year": int,                # offer.session.year,
-        "sessional_semester": int,            # offer.session.semester,
+        "sessionalYear": int,                # offer.session.year,
+        "sessionalSemester": int,            # offer.session.semester,
         "hours": int,                         # offer.hours,
-        "start_date": string,                 # offer.session.start_date
-        "end_date: string,                    # offer.session.end_date
+        "startDate": string,                 # offer.session.start_date
+        "endDate: string,                    # offer.session.end_date
         "pay": int,                           # offer.session.pay
         "link": string,                       # offer.link
         "signature": blob,                    # offer.signature
       },
-      "contract_statuses": {
-        "nag_count": int,                     # offer.nag_count
+      "contractStatuses": {
+        "nagCount": int,                     # offer.nag_count
         "status": string,                     # offer.status
-        "hr_status": string,                  # offer.hr_status
-        "ddah_status": string,                # offer.ddah_status
-        "sent_at": string,                    # offer.send_date,
-        "printed_at": string,                 # offer.print_time
+        "hrStatus": string,                  # offer.hr_status
+        "ddahStatus": string,                # offer.ddah_status
+        "sentAt": string,                    # offer.send_date,
+        "printedAt": string,                 # offer.print_time
       }
+    }
+  }
+}
+
+"sessions": {
+  "fetching": int,                            # count of currently active GET requests for this resource
+  "list": {  
+    sessionId: {
+      "year": int,
+      "startDate": string,
+      "endDate": string,
+      "semester": string,
+      "pay": int
     }
   }
 }
