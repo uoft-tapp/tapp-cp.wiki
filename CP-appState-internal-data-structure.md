@@ -10,7 +10,7 @@
       "studentNumber": int,                  # offer.applicant.student_number
       "email": string,                       # offer.applicant.email
       "position": string,                    # offer.position
-      "session": sessionId [int]             # offer.session.id
+      "session": sessionId (int)             # offer.session.id
       "hours": int,                          # offer.hours
       "nagCount": int,                       # offer.nag_count
       "status": string,                      # offer.status
@@ -52,3 +52,5 @@
   fieldIndex: categoryIndex (int)             # fieldIndex is an index into the list of fields used by TableMenu
                                               # categoryIndex is an index into the list of categories for the field
 }
+
+"selectedSession": sessionId (int)
