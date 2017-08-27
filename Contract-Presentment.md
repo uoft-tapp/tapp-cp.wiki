@@ -5,7 +5,7 @@
 - [ ] login to view
 - [x] send contracts
 - [x] send nag emails (email in batch)
-- [ ] modify sessional pay
+- [x] modify sessional pay
 - [x] withdraw applicant
 - [x] update DDAH status and HRIS status
 - [x] print contract
