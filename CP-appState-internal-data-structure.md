@@ -18,6 +18,7 @@
       "ddahStatus": string,                  # offer.ddah_status
       "sentAt": string,                      # offer.send_date,
       "printedAt": string,                   # offer.print_time
+      "link": string,                        # offer.link
     }
   }
 }
