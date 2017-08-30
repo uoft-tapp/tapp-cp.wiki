@@ -68,7 +68,9 @@
       "cap": int,
       "waitlist": int,
       "qual": string,
-      "resp": string
+      "resp": string,
+      "startDate": string,
+      "endDate": string
     }
   }
 }
