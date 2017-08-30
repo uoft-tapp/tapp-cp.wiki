@@ -28,8 +28,6 @@
   "list": {  
     sessionId: {
       "year": int,
-      "startDate": string,
-      "endDate": string,
       "semester": string,
       "pay": number
     }
