@@ -38,7 +38,7 @@
 ```
 ### View data
 ```
-"role": string,                               # instructor or administrator
+"role": [string],                             # instructor or administrator
 "user": string,                               # username of current user
 
 "notifications": [string]                     # unread notifications
