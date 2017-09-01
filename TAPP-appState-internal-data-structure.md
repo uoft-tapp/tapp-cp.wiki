@@ -88,6 +88,7 @@
 ```
 "nav": {
   "roles": [string],                          # role(s) of current user
+  "selectedRole": string,                     # selected role of current user
   "user": string,                             # username of current user
   "selectedTab": string,                      # selected tab/view
   "notifications": [string]                   # unread notifications
