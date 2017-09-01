@@ -87,7 +87,7 @@
 ### View data
 ```
 "nav": {
-  "role": string,                             # instructor or administrator
+  "roles": [string],                          # role(s) of current user
   "user": string,                             # username of current user
   "selectedTab": string,                      # selected tab/view
   "notifications": [string]                   # unread notifications
