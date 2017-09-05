@@ -10,6 +10,7 @@
       "studentNumber": int,                  # offer.applicant.student_number
       "email": string,                       # offer.applicant.email
       "position": positionId (int),          # offer.position_id
+      "course": string,                      # offer.position
       "session": sessionId (int),            # offer.session.id
       "hours": int,                          # offer.hours
       "nagCount": int,                       # offer.nag_count
