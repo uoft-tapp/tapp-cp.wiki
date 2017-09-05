@@ -29,12 +29,18 @@
     positionId: {
       "name": string,
       "code": string,
-      "campus": string,
       "instructors": [instructorId (int)],
       "estimatedPositions": int,
       "estimatedEnrol": int,
       "positionHours": int
     }
+  }
+}
+
+"instructors": {
+  "fetching": int,                 # count of currently active GET requests for this resource
+  "list": {
+    instructorId: name (string)
   }
 }
 
