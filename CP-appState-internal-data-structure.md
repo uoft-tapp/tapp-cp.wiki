@@ -9,7 +9,7 @@
       "lastName": string,                    # offer.applicant.last_name
       "studentNumber": int,                  # offer.applicant.student_number
       "email": string,                       # offer.applicant.email
-      "position": string,                    # offer.position
+      "position": positionId (int),          # offer.position_id
       "session": sessionId (int),            # offer.session.id
       "hours": int,                          # offer.hours
       "nagCount": int,                       # offer.nag_count
@@ -19,6 +19,21 @@
       "sentAt": string,                      # offer.send_date,
       "printedAt": string,                   # offer.print_time
       "link": string,                        # offer.link
+    }
+  }
+}
+
+"courses": {
+  "fetching": int,                           # count of currently active GET requests for this resource
+  "list": {
+    positionId: {
+      "name": string,
+      "code": string,
+      "campus": string,
+      "instructors": [instructorId (int)],
+      "estimatedPositions": int,
+      "estimatedEnrol": int,
+      "positionHours": int
     }
   }
 }
