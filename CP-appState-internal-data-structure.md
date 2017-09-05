@@ -100,13 +100,6 @@
     }
   }
 }
-
-"instructors": {
-  "fetching": int,                 # count of currently active GET requests for this resource
-  "list": {
-    instructorId: name (string)
-  }
-}
 ```
 ### View data
 ```
