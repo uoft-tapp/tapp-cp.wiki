@@ -82,7 +82,7 @@
 
 "ddah": [
   "units": int,
-  "duty": dutyId (int),
-
+  "duties": dutyId (int),
+  "time": int
 ]
 ```
