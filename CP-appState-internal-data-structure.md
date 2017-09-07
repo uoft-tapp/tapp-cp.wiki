@@ -41,9 +41,9 @@
 ```
 ### View data
 ```
-"roles": [string],                            # role(s) of current user
-"selectedRole": string,                       # selected role of current user
-"user": string,                               # username of current user
+"roles": [string]                             # role(s) of current user
+"selectedRole": string                        # selected role of current user
+"user": string                                # username of current user
 
 "notifications": [string]                     # unread notifications
 
@@ -63,51 +63,26 @@
 
 ### DB data
 ```
-"offers": {
-  "fetching": int,                           # count of currently active GET requests for this resource
+"duties": {
+  "fetching": int,                            # count of currently active GET requests for this resource
   "list": {  
-    offerId: {                               # offer.id
-      "applicantId": int,                    # offer.applicant_id
-      "firstName": string,                   # offer.applicant.first_name
-      "lastName": string,                    # offer.applicant.last_name
-      "studentNumber": int,                  # offer.applicant.student_number
-      "email": string,                       # offer.applicant.email
-      "position": positionId (int),          # offer.position_id
-      "course": string,                      # offer.position
-      "session": sessionId (int),            # offer.session.id
-      "hours": int,                          # offer.hours
-      "nagCount": int,                       # offer.nag_count
-      "status": string,                      # offer.status
-      "hrStatus": string,                    # offer.hr_status
-      "ddahStatus": string,                  # offer.ddah_status
-      "sentAt": string,                      # offer.send_date,
-      "printedAt": string,                   # offer.print_time
-      "link": string,                        # offer.link
-    }
-  }
-}
-
-"courses": {
-  "fetching": int,                           # count of currently active GET requests for this resource
-  "list": {
-    positionId: {
-      "name": string,
-      "code": string,
-      "instructors": [instructorId (int)],
-      "estimatedPositions": int,
-      "estimatedEnrol": int,
-      "positionHours": int
-    }
+    dutyId: description (string)
   }
 }
 ```
 ### View data
 ```
-"roles": [string],                            # role(s) of current user
-"selectedRole": string,                       # selected role of current user
-"user": string,                               # username of current user
+"roles": [string]                             # role(s) of current user
+"selectedRole": string                        # selected role of current user
+"user": string                                # username of current user
 
 "notifications": [string]                     # unread notifications
 
 "alerts": [string]                            # active alerts
+
+"ddah": [
+  "units": int,
+  "duty": dutyId (int),
+
+]
 ```
