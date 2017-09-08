@@ -81,10 +81,17 @@
 
 "alerts": [string]                            # active alerts
 
-"ddah": [
-  "units": int,
-  "duty": dutyId (int),
-  "type": string,
-  "time": int
-]
+"ddah": {
+  "worksheet": [{
+    "units": int,
+    "duty": dutyId (int),
+    "type": string,
+    "time": int,
+    "total": number
+  }],
+  "total": number,
+  "summary": {
+    dutyId: int
+  }
+}
 ```
