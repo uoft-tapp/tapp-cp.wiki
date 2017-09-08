@@ -86,12 +86,7 @@
     "units": int,
     "duty": dutyId (int),
     "type": string,
-    "time": int,
-    "total": number
-  }],
-  "total": number,
-  "summary": {
-    dutyId: int
-  }
+    "time": int
+  }]
 }
 ```
