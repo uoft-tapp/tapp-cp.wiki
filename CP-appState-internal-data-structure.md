@@ -64,10 +64,31 @@
 
 ### DB data
 ```
+"categories": {
+  "fetching": int,                            # count of currently active GET requests for this resource
+  "list": {  
+    categoryId: description (string)
+  }
+}
+
 "duties": {
   "fetching": int,                            # count of currently active GET requests for this resource
   "list": {  
     dutyId: description (string)
+  }
+}
+
+"offers": {
+  "fetching": int,                            # count of currently active GET requests for this resource
+  "list": {  
+
+  }
+}
+
+"trainings": {
+  "fetching": int,                            # count of currently active GET requests for this resource
+  "list": {  
+    trainingId: description (string)
   }
 }
 ```
