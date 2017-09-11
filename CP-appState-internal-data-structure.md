@@ -100,7 +100,8 @@
     "status": string,
     "ddah": string,
     "firstName": string,
-    "lastName": string
+    "lastName": string,
+    "utorid": string
   }
 }
 
