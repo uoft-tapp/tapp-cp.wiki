@@ -96,7 +96,11 @@
 "offers": {
   "fetching": int,                            # count of currently active GET requests for this resource
   "list": {  
-
+    "position": positionId (int),
+    "status": string,
+    "ddah": string,
+    "firstName": string,
+    "lastName": string
   }
 }
 
