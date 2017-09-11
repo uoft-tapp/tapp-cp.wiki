@@ -105,6 +105,25 @@
   }
 }
 
+"templates": {
+  "fetching": int,                            # count of currently active GET requests for this resource
+  "list": {  
+    templateId: {
+      "name": string,
+      "optional": boolean,
+      "position": positionId (int),
+      "tutorialCategory": string,
+      "allocations": [{
+        "units": int,
+        "duty": dutyId (int),
+        "type": string,
+        "time": int
+      }],
+      "trainings": [ trainingId (int) ],
+      "categories": [ categoryId (int) ],
+  }
+}
+
 "trainings": {
   "fetching": int,                            # count of currently active GET requests for this resource
   "list": {  
