@@ -71,6 +71,21 @@
   }
 }
 
+"courses": {
+  "fetching": int,                 # count of currently active GET requests for this resource
+  "list": {
+    positionId: {
+      "name": string,
+      "code": string,
+      "campus": string,
+      "session": sessionId (int),
+      "estimatedEnrol": int,
+      "cap": int,
+      "waitlist": int
+    }
+  }
+}
+
 "duties": {
   "fetching": int,                            # count of currently active GET requests for this resource
   "list": {  
