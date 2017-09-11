@@ -117,14 +117,12 @@
 
 "alerts": [string]                            # active alerts
 
-"ddah": {
-  "worksheet": [{
-    "units": int,
-    "duty": dutyId (int),
-    "type": string,
-    "time": int
-  }]
+"ddah": [{
+  "units": int,
+  "duty": dutyId (int),
+  "type": string,
+  "time": int
+}]
 
-  "selectedCourse": positionId (int),
-}
+"selectedCourse": positionId (int),
 ```
