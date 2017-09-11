@@ -11,7 +11,7 @@
       "lastName": string,                    # offer.applicant.last_name
       "studentNumber": int,                  # offer.applicant.student_number
       "email": string,                       # offer.applicant.email
-      "position": positionId (int),          # offer.position_id
+      "position": positionId (int),          # offer.position_ide
       "course": string,                      # offer.position
       "session": sessionId (int),            # offer.session.id
       "hours": int,                          # offer.hours
