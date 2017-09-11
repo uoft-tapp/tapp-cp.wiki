@@ -124,5 +124,7 @@
     "type": string,
     "time": int
   }]
+
+  "selectedCourse": positionId (int),
 }
 ```
