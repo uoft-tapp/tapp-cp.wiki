@@ -1,3 +1,7 @@
+Discussion? Is there really no place to make comments on a wiki page?
+I was hoping for a PR like comment area, but no. For now:
+* [Summer2017PostMortemComments](Summer2017PostMortemComments)
+
 ## Lloyd's comments post-launch
 
 Now that the app is live and in use by students and the dust is settling,
