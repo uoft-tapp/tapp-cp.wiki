@@ -2,7 +2,7 @@
 
 ------- Forwarded Message
 
-From: flaps@cs.toronto.edu (Alan J Rosenthal)
+From: (Alan J Rosenthal)
 To: 
 Subject: shibboleth registration
 Date: Fri, 14 Jul 2017 16:12:38 -0400
