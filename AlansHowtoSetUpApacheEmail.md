@@ -90,7 +90,7 @@ Landy, for you I think this would be simply "a2enmod shib"
 also might need "ShibCompatValidUser On" somewhere, but I think you won't.
 
 - --
-
+```
 $ diff shibboleth2.xml.orig shibboleth2.xml
 23c23
 <     <ApplicationDefaults entityID="https://sp.example.org/shibboleth"
@@ -119,9 +119,9 @@ $ diff shibboleth2.xml.orig shibboleth2.xml
 - ---
 >         <AttributeExtractor type="XML" validate="true" path="attribute-map-UofT-template.xml"/>
 $
+```
 
-AKA
-
+```
 $ diff -c shibboleth2.xml.orig shibboleth2.xml
 *** shibboleth2.xml.orig        Mon Feb 27 18:36:40 2012
 - --- shibboleth2.xml     Tue Jul 23 14:14:17 2013
@@ -201,6 +201,6 @@ $ diff -c shibboleth2.xml.orig shibboleth2.xml
 
           <!-- Use a SAML query if no attributes are supplied during SSO. -->
           <AttributeResolver type="Query" subjectMatch="true"/>
-$
+```
 
 ------- End of Forwarded Message
