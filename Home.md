@@ -31,12 +31,15 @@ Preview is that we have an example repo for this diagram:
 ## first rough attempt at illustrating our process
 first attempt was rough: [GithubGitFlowExperiment](GithubGitFlowExperiment)
 
+
 ### Lots to learn. Save notes somewhere!
 [RevProxyStudyNotes](RevProxyStudyNotes)
 
 shib: [must read for basic definitions: https://www.shibboleth.net/index/basic/](https://www.shibboleth.net/index/basic/)
 
 UofT Internal Network Services recipes are hard to follow: [UtoridAuthentication](UtoridAuthentication)
+
+Alan's how-to set up apache email: [AlansHowtoSetUpApacheEmail](AlansHowtoSetUpApacheEmail)
 
 ## summer 2017 post-mortem
 [Summer2017PostMortem](Summer2017PostMortem)
