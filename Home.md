@@ -38,3 +38,7 @@ shib: [must read for basic definitions: https://www.shibboleth.net/index/basic/]
 
 UofT Internal Network Services recipes are hard to follow: [UtoridAuthentication](UtoridAuthentication)
 
+## summer 2017 post-mortem
+[Summer2017PostMortem](Summer2017PostMortem)
+
+
