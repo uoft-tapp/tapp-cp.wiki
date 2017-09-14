@@ -167,4 +167,6 @@
   "type": string,                             # one of { 'template', 'offer' }
   "id": offerId (int) or templateId (int)
 }
+
+"selectedCourse": positionId (int)
 ```
