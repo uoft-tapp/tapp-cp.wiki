@@ -125,6 +125,7 @@
       }],
       "trainings": [trainingId (int)],
       "categories": [categoryId (int)],
+    }
   }
 }
 
