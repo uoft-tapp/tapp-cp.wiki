@@ -142,11 +142,24 @@
 "alerts": [string]                            # active alerts
 
 "ddah": [{
-  "units": int,
-  "duty": dutyId (int),
-  "type": string,
-  "time": int
+  "supervisor": instructorId (int),
+  "tutCategory": string,
+  "optional": boolean,
+  "requiresTraining": boolean,
+  "worksheet": [{ 
+    "id": int, 
+    "units": int, 
+    "duty": dutyId (int),
+    "type": string,
+    "time": int 
+  }],
+  "trainings": [trainingId (int)],
+  "categories": [categoryId (int)],
+  "changed": boolean                          # whether the ddah been changed since it was last saved
 }]
 
-"selectedCourse": positionId (int),
+"selectedDdah": {
+  "type": string,                             # one of { 'new', 'template', 'offer' }
+  "id": offerId (int) or templateId (int)
+}
 ```
