@@ -164,7 +164,7 @@
 }
 
 "selectedDdah": {
-  "type": string,                             # one of { 'new', 'template', 'offer' }
+  "type": string,                             # one of { 'template', 'offer' }
   "id": offerId (int) or templateId (int)
 }
 ```
