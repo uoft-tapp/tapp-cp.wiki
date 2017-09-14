@@ -81,7 +81,10 @@
       "session": sessionId (int),
       "estimatedEnrol": int,
       "cap": int,
-      "waitlist": int
+      "waitlist": int,
+      "instructors": {
+        instructorId: string
+      }
     }
   }
 }
