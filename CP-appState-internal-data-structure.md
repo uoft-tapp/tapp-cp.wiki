@@ -147,7 +147,7 @@
 "alerts": [string]                            # active alerts
 
 "ddah": {
-  "supervisor": instructorId (int),
+  "supervisor": string,
   "tutCategory": string,
   "optional": boolean,
   "requiresTraining": boolean,
