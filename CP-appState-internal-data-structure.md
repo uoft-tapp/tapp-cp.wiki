@@ -123,8 +123,8 @@
         "type": string,
         "time": int
       }],
-      "trainings": [ trainingId (int) ],
-      "categories": [ categoryId (int) ],
+      "trainings": [trainingId (int)],
+      "categories": [categoryId (int)],
   }
 }
 
