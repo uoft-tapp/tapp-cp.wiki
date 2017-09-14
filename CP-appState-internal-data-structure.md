@@ -110,10 +110,11 @@
   "list": {  
     templateId: {
       "name": string,
+      "tutCategory": string,
       "optional": boolean,
-      "position": positionId (int),
-      "tutorialCategory": string,
-      "allocations": [{
+      "requiresTraining": boolean,
+      "worksheet": [{
+        "id": int,
         "units": int,
         "duty": dutyId (int),
         "type": string,
