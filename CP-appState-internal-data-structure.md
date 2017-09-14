@@ -145,7 +145,7 @@
 
 "alerts": [string]                            # active alerts
 
-"ddah": [{
+"ddah": {
   "supervisor": instructorId (int),
   "tutCategory": string,
   "optional": boolean,
@@ -160,7 +160,7 @@
   "trainings": [trainingId (int)],
   "categories": [categoryId (int)],
   "changed": boolean                          # whether the ddah been changed since it was last saved
-}]
+}
 
 "selectedDdah": {
   "type": string,                             # one of { 'new', 'template', 'offer' }
