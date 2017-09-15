@@ -100,7 +100,7 @@
       "tutCategory": string,
       "optional": boolean,
       "requiresTraining": boolean,
-      "worksheet": [{
+      "allocations": [{
         "id": int,
         "units": int,
         "duty": dutyId (int),
@@ -170,12 +170,12 @@
 
 "alerts": [string]                            # active alerts
 
-"ddah": {
+"ddahWorksheet": {
   "supervisor": string,
   "tutCategory": string,
   "optional": boolean,
   "requiresTraining": boolean,
-  "worksheet": [{ 
+  "allocations": [{ 
     "id": int, 
     "units": int, 
     "duty": dutyId (int),
@@ -187,7 +187,7 @@
   "changed": boolean                          # whether the ddah been changed since it was last saved
 }
 
-"selectedDdah": {
+"selectedDdahData": {
   "type": string,                             # one of { 'template', 'offer' }
   "id": offerId (int) or templateId (int)
 }
