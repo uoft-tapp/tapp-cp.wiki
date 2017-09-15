@@ -125,7 +125,7 @@
   "list": {  
     "position": positionId (int),
     "status": string,
-    "ddah": string,
+    "ddahStatus": string,
     "firstName": string,
     "lastName": string,
     "utorid": string
@@ -137,7 +137,6 @@
   "list": {  
     templateId: {
       "name": string,
-      "tutCategory": string,
       "optional": boolean,
       "requiresTraining": boolean,
       "worksheet": [{
@@ -172,7 +171,6 @@
 
 "ddahWorksheet": {
   "supervisor": string,
-  "tutCategory": string,
   "optional": boolean,
   "requiresTraining": boolean,
   "allocations": [{ 
@@ -191,6 +189,4 @@
   "type": string,                             # one of { 'template', 'offer' }
   "id": offerId (int) or templateId (int)
 }
-
-"selectedCourse": positionId (int)
 ```
