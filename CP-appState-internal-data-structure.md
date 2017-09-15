@@ -89,6 +89,30 @@
   }
 }
 
+"ddahs": {
+  "fetching": int,                            # count of currently active GET requests for this resource
+  "list": {  
+    ddahId: {
+      "offer": offerId (int),
+      "position": positionId (int),
+      "department": string,
+      "supervisor": string,
+      "tutCategory": string,
+      "optional": boolean,
+      "requiresTraining": boolean,
+      "worksheet": [{
+        "id": int,
+        "units": int,
+        "duty": dutyId (int),
+        "type": string,
+        "time": int
+      }],
+      "trainings": [trainingId (int)],
+      "categories": [categoryId (int)],
+    }
+  }
+}
+
 "duties": {
   "fetching": int,                            # count of currently active GET requests for this resource
   "list": {  
