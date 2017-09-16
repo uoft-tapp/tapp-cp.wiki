@@ -28,6 +28,7 @@
       "authSignDate": string,
       "studentSignature": string,
       "studentSignDate": string,
+      "link": string,
     }
   }
 }
@@ -147,6 +148,7 @@
       "authSignDate": string,
       "studentSignature": string,
       "studentSignDate": string,
+      "link": string,
     }
   }
 }
