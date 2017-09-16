@@ -2,6 +2,36 @@
 
 ### DB data
 ```
+"ddahs": {
+  "fetching": int,                            # count of currently active GET requests for this resource
+  "list": {  
+    ddahId: {
+      "offer": offerId (int),
+      "position": positionId (int),
+      "department": string,
+      "supervisor": string,
+      "tutCategory": string,
+      "optional": boolean,
+      "requiresTraining": boolean,
+      "allocations": [{
+        "id": int,
+        "units": int,
+        "duty": dutyId (int),
+        "type": string,
+        "time": int
+      }],
+      "trainings": [trainingId (int)],
+      "categories": [categoryId (int)],
+      "superSignature": string,
+      "superSignDate": string,
+      "authSignature": string,
+      "authSignDate": string,
+      "studentSignature": string,
+      "studentSignDate": string,
+    }
+  }
+}
+
 "offers": {
   "fetching": int,                           # count of currently active GET requests for this resource
   "list": {  
