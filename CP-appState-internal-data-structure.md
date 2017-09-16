@@ -104,7 +104,7 @@
 }
 
 "courses": {
-  "fetching": int,                 # count of currently active GET requests for this resource
+  "fetching": int,                            # count of currently active GET requests for this resource
   "list": {
     positionId: {
       "name": string,
@@ -175,8 +175,7 @@
   "fetching": int,                            # count of currently active GET requests for this resource
   "list": {  
     templateId: {
-      "name": string,app/controllers/ddahs_controller.rb
-
+      "name": string,
       "optional": boolean,
       "requiresTraining": boolean,
       "allocations": [{
