@@ -139,7 +139,7 @@
       "name": string,
       "optional": boolean,
       "requiresTraining": boolean,
-      "worksheet": [{
+      "allocations": [{
         "id": int,
         "units": int,
         "duty": dutyId (int),
