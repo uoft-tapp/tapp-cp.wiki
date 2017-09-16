@@ -110,6 +110,11 @@
       "trainings": [trainingId (int)],
       "categories": [categoryId (int)],
       "superSignature": string,
+      "superSignDate": string,
+      "authSignature": string,
+      "authSignDate": string,
+      "studentSignature": string,
+      "studentSignDate": string,
     }
   }
 }
