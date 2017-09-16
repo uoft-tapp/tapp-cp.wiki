@@ -128,7 +128,8 @@
     "ddahStatus": string,
     "firstName": string,
     "lastName": string,
-    "utorid": string
+    "utorid": string,
+    "hours": int
   }
 }
 
