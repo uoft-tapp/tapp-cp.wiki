@@ -109,6 +109,7 @@
       }],
       "trainings": [trainingId (int)],
       "categories": [categoryId (int)],
+      "superSignature": string,
     }
   }
 }
@@ -137,7 +138,8 @@
   "fetching": int,                            # count of currently active GET requests for this resource
   "list": {  
     templateId: {
-      "name": string,
+      "name": string,app/controllers/ddahs_controller.rb
+
       "optional": boolean,
       "requiresTraining": boolean,
       "allocations": [{
