@@ -99,9 +99,20 @@ When fetchAll is called appState, for each data-type (applicant, application, co
 
 Once the flag is set, fetchAll calls the resource getters (getApplicants(), getApplications(), getAssignments etc). These getters default to fetching ALL their data (so older applications can be pulled up if they weren't flushed from the db). 
 The resources getters call **getHelper**, which in turn call **fetchHelper**.
+
+The results of fetchHelper determine how the json response is handled, but assuming a successful fetch the data goes back down the chain:
+
+`fetchHelper returns a promise > getHelper which then triggers a callback > onFetch___Success which then returns data > fetchAll`
+
+
 **getHelper**: an intermediate step to add config of the kind of method being used (GET PUT POST etc)
+
 **fetchHelper**: makes the call using the "fetch" js method. Returns a promise. 
-The results of fetchHelper determine
+
+**onFetch____Success**: these functions return the data in a model that the front-end can use "efficiently" (or we hope it's efficiently).
+
+
+
 
 
 ## Database Model vs Front end Model
