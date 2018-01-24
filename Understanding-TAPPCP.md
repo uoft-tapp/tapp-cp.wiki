@@ -96,6 +96,10 @@ When fetchAll is called appState, for each data-type (applicant, application, co
 
 [Picture of setFetchingDataList]
 
+> Minor Q: In setFetchingDataList if fetching is false and success isn't defined, then won't the function throw an error? In fetchAll, the catch case can lead to that error. 
+
+_Probably will never happen unless for some reason onFetch_Success functions are ... broken._
+
 
 Once the flag is set, fetchAll calls the resource getters (getApplicants(), getApplications(), getAssignments etc). These getters default to fetching ALL their data (so older applications can be pulled up if they weren't flushed from the db). 
 The resources getters call **getHelper**, which in turn call **fetchHelper**.
@@ -104,15 +108,22 @@ The results of fetchHelper determine how the json response is handled, but assum
 
 `fetchHelper returns a promise > getHelper which then triggers a callback > onFetch___Success which then returns data > fetchAll`
 
-
 **getHelper**: an intermediate step to add config of the kind of method being used (GET PUT POST etc)
 
 **fetchHelper**: makes the call using the "fetch" js method. Returns a promise. 
 
 **onFetch____Success**: these functions return the data in a model that the front-end can use "efficiently" (or we hope it's efficiently).
 
+The data is then saved in appState, **set__List**.
+
+_NOTES:_
+_This fetching behavior can be improved ... fetch only what you need ... by rounds? By recently submitted applications? By backing up and flushing tables?_
 
 
+POSTING DATA QUICK NOTES
+- I noticed in postAssignment, after setting data in the database, we pull the entire set of assignments again
+- The same thing applies when adding/updating notes for applicants or updating courses
+- These are large tables ... potentially really dangerous to do that.
 
 
 ## Database Model vs Front end Model
