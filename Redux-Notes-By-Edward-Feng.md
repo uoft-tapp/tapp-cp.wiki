@@ -1,5 +1,3 @@
-# Redux Notes by Edward Feng
-
 ## Why Redux
 - **Predictable**: When the same state is given to render the view, the view will always be the same.
 - **Consistent**: In a MVC model, there are times when you have to use bi-directional data flow => trouble with consistency. Using Redux that only updates the main store (AppState), it controls the consistency of the data across the whole application.
